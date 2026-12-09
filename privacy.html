@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MePost – Informativa sulla privacy</title>
+<style>
+  :root { --brand:#F26B1D; --ink:#1F1611; --muted:#7A6558; --bg:#FAF6F2; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+  .wrap { max-width:760px; margin:0 auto; padding:40px 24px 56px; }
+  h1 { color:var(--brand); margin-top:0; }
+  h2 { font-size:1.15rem; margin-top:28px; }
+  a { color:var(--brand); }
+  .muted { color:var(--muted); font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="index.html">← MePost</a></p>
+  <h1>Informativa sulla privacy di MePost</h1>
+  <p class="muted">Ultimo aggiornamento: 9 dicembre 2026</p>
+
+  <p>MePost è un'app Android di uso personale che permette di scansionare, catalogare e archiviare la propria posta
+    (lettere cartacee ed email). Questa informativa spiega quali dati tratta e dove vengono conservati.</p>
+
+  <h2>Nessun server di MePost</h2>
+  <p>MePost non ha server propri e non raccoglie, vende o condivide dati con lo sviluppatore o con terzi.
+    Non contiene pubblicità, sistemi di tracciamento o analisi statistiche.</p>
+
+  <h2>Dati trattati sul telefono</h2>
+  <p>I documenti scansionati o importati, il testo letto (OCR, eseguito interamente sul telefono), le cartelle, i tag
+    e gli altri dati inseriti dall'utente sono salvati nella memoria privata dell'app sul dispositivo.</p>
+
+  <h2>Google Drive</h2>
+  <p>Se l'utente collega il proprio account Google, MePost usa l'autorizzazione <code>drive.file</code>: può vedere e
+    modificare <strong>solo i file e le cartelle che crea lei stessa</strong> (la cartella "MePost" con i documenti
+    archiviati e il file dei metadati <code>_mepost/archivio.json</code>). Non ha accesso al resto del Drive.
+    I dati restano nell'account Google dell'utente e sono soggetti alle norme di Google.
+    L'uso delle informazioni ricevute dalle API di Google rispetta le
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Norme relative ai dati utente dei servizi API di Google</a>,
+    inclusi i requisiti di uso limitato.</p>
+
+  <h2>NAS di casa</h2>
+  <p>Se l'utente configura una NAS, MePost vi copia i documenti attraverso la rete locale. La password della NAS
+    non viene salvata: viene chiesta a ogni sincronizzazione.</p>
+
+  <h2>Suggerimenti con intelligenza artificiale (facoltativi)</h2>
+  <p>Solo se l'utente inserisce una propria chiave API di Google Gemini e preme "Suggerisci" su un documento, il testo
+    di quel documento viene inviato a Google Gemini per proporre oggetto, cartella e tag. Senza questa azione esplicita
+    nessun testo viene inviato.</p>
+
+  <h2>Cancellazione dei dati</h2>
+  <p>Disinstallando l'app si eliminano i dati sul telefono. Le copie su Google Drive e sulla NAS restano nell'archivio
+    dell'utente, che può cancellarle in qualsiasi momento. L'accesso di MePost a Google Drive si può revocare da
+    <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
+
+  <h2>Contatti</h2>
+  <p>Per domande: e.meucci@gmail.com</p>
+</div>
+</body>
+</html>
